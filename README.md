@@ -43,6 +43,14 @@ systems, and I run most of my stack self-hosted.
 
 *Most of my project work lives in private repositories.*
 
+### 🇸🇦 نبذة
+
+أصمّم وأطوّر وأشغّل **منصات SaaS متعددة المستأجرين** من البداية إلى النهاية — من البنية الخلفية المشتركة والفوترة، إلى تطبيقات الويب والجوال، وصولاً إلى خطوط CI/CD والخوادم التي تعمل عليها. أبني منتجات متعددة اللغات، بما فيها العربية ودعم الكتابة من اليمين إلى اليسار.
+
+*معظم أعمالي في مستودعات خاصة.*
+
+🗣️ **Sprachen / Languages:** Deutsch · English · العربية
+
 ---
 
 ### 📈 Selected highlights
@@ -85,6 +93,7 @@ systems, and I run most of my stack self-hosted.
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 **DevOps & Infrastructure**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
@@ -109,6 +118,53 @@ systems, and I run most of my stack self-hosted.
 
 ---
 
+### 🏗️ So baue ich SaaS / How I build SaaS
+
+```mermaid
+flowchart LR
+  subgraph Clients
+    W[Web · Vue/React SSR]
+    M[Mobile · Flutter]
+    D[Desktop · Electron]
+  end
+  subgraph Platform["Shared platform foundation"]
+    A[Auth & Roles]
+    T[Multi-tenancy]
+    B[Billing & Entitlements]
+    API[REST / GraphQL API]
+  end
+  subgraph Data
+    PG[(PostgreSQL / MySQL)]
+    R[(Redis · Cache & Queues)]
+  end
+  subgraph Ops["Self-hosted ops"]
+    CI[GitHub Actions · CI/CD]
+    DK[Docker · Nginx]
+    N8[n8n · Automation & Monitoring]
+  end
+  W & M & D --> API
+  API --> A & T & B
+  T --> PG
+  API --> R
+  CI --> DK
+  DK -.runs.-> Platform
+  N8 -.watches.-> Platform
+```
+
+---
+
+### 📊 GitHub-Statistik / Stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aalfayad/aalfayad/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" height="170" />
+  <img src="https://raw.githubusercontent.com/aalfayad/aalfayad/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" height="170" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aalfayad&hide_border=true&theme=github-dark-blue&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
+</p>
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aalfayad/aalfayad/output/github-snake-dark.svg?v=2">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aalfayad/aalfayad/output/github-snake.svg?v=2">
@@ -118,6 +174,9 @@ systems, and I run most of my stack self-hosted.
 ---
 
 ### 📫 Kontakt / Links
+
+🤝 **Offen für Austausch und Projektanfragen** — am besten per LinkedIn.
+*Open to exchange and project inquiries — best reached via LinkedIn.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-a-b1987a1b9/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3645-852X)
