@@ -1,9 +1,14 @@
 <h1 align="center">Abdullah Alfayad</h1>
+
 <p align="center">
-  <b>Full-Stack & SaaS Engineer</b> · Firmus Software · Osnabrück, Germany
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=620&color=58A6FF&lines=Full-Stack+%26+SaaS+Engineer;Multi-tenant+SaaS%2C+end+to+end;Self-hosted+%C2%B7+secure+by+default" alt="roles" />
+</p>
+
+<p align="center">
+  IT-Consultant · Fachinformatiker für Anwendungsentwicklung · Osnabrück, Germany
 </p>
 <p align="center">
-  IT-Consultant · Fachinformatiker für Anwendungsentwicklung
+  💼 Currently at <a href="https://github.com/john-it-com">John-IT</a>
 </p>
 
 ---
@@ -88,6 +93,7 @@ systems, and I run most of my stack self-hosted.
 
 ---
 
-### 📫 Links
+### 📫 Kontakt / Links
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-a-b1987a1b9/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3645-852X)
