@@ -8,7 +8,21 @@
 
 ---
 
-### 👋 About
+### 🇩🇪 Über mich
+
+Ich entwickle und betreibe **Multi-Tenant-SaaS-Plattformen** end-to-end — von der
+gemeinsamen Backend-Basis und Abrechnung über die Web- und Mobile-Clients bis zu den
+CI/CD-Pipelines und den Servern, auf denen alles läuft. Meine Arbeit ist Full-Stack:
+Backend-Architektur, moderne Frontends, Mobile-Apps sowie die Automatisierung und
+Infrastruktur drumherum — gebaut für mehrere Regionen und Sprachen, inklusive
+Rechts-nach-links.
+
+Mir sind saubere Architektur, Performance, Testabdeckung und „secure by default"
+wichtig, und ich betreibe meinen Stack größtenteils selbst gehostet.
+
+*Der Großteil meiner Projektarbeit liegt in privaten Repositories.*
+
+### 🇬🇧 About
 
 I design, build and operate **multi-tenant SaaS platforms** end to end — from a shared
 backend foundation and billing, to the web and mobile clients, to the CI/CD pipelines
@@ -19,11 +33,11 @@ run in multiple regions and languages, including right-to-left.
 I care about clean architecture, performance, test coverage and secure-by-default
 systems, and I run most of my stack self-hosted.
 
-Most of my project work lives in private repositories.
+*Most of my project work lives in private repositories.*
 
 ---
 
-### 🛠️ Tech I work with
+### 🛠️ Tech-Stack / Tech I work with
 
 **Backend**
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
@@ -64,13 +78,13 @@ Most of my project work lives in private repositories.
 
 ---
 
-### 🔭 What I focus on
+### 🔭 Schwerpunkte / Focus
 
-- **Multi-tenant SaaS** — shared platform foundation, tenancy, roles & entitlements, billing
-- **Full-stack product work** — web apps (SSR), mobile apps, internal tooling
-- **DevOps** — Dockerized stacks, CI/CD, self-hosted infrastructure, monitoring & automation
-- **Performance & security** — load-time optimization, hardening, automated quality gates
-- **Internationalization** — multi-language products incl. Arabic / RTL
+- **Multi-Tenant-SaaS** — Plattform-Basis, Mandanten, Rollen & Entitlements, Billing
+- **Full-Stack-Produktarbeit / Full-stack product** — Web (SSR), Mobile, interne Tools
+- **DevOps** — dockerisierte Stacks, CI/CD, selbst gehostete Infrastruktur, Monitoring & Automatisierung
+- **Performance & Security** — Ladezeit-Optimierung, Hardening, automatisierte Quality-Gates
+- **Internationalisierung / i18n** — mehrsprachige Produkte inkl. Arabisch / RTL
 
 ---
 
