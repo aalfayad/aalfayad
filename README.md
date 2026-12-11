@@ -10,6 +10,9 @@
 <p align="center">
   💼 Currently at <a href="https://github.com/john-it-com">John-IT</a>
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aalfayad&label=Profile%20views&color=58A6FF&style=flat" alt="profile views" />
+</p>
 
 ---
 
@@ -39,6 +42,19 @@ I care about clean architecture, performance, test coverage and secure-by-defaul
 systems, and I run most of my stack self-hosted.
 
 *Most of my project work lives in private repositories.*
+
+---
+
+### 📈 Selected highlights
+
+- ⚡ Cut a SaaS app's initial JS bundle by **~55%** (≈350 → 157 kB gzip)
+- 🚀 Introduced **server-side rendering** — first contentful paint from ~6s to **under 3s** on low-end devices
+- 🗄️ Reduced per-interaction DB queries from ~22–25 down to **6–9** (caching & query consolidation)
+- 🏗️ Built a **multi-tenant platform foundation** powering several products (tenancy, roles & entitlements, billing)
+- 🔒 Hardened production — closed an account-takeover and other security issues, added automated dependency/security monitoring
+- ✅ Kept **500+ automated tests** behind CI quality gates (static analysis, coding-standard checks)
+
+> Metrics from real work; product names kept private.
 
 ---
 
@@ -90,6 +106,14 @@ systems, and I run most of my stack self-hosted.
 - **DevOps** — dockerisierte Stacks, CI/CD, selbst gehostete Infrastruktur, Monitoring & Automatisierung
 - **Performance & Security** — Ladezeit-Optimierung, Hardening, automatisierte Quality-Gates
 - **Internationalisierung / i18n** — mehrsprachige Produkte inkl. Arabisch / RTL
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aalfayad/aalfayad/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aalfayad/aalfayad/output/github-snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/aalfayad/aalfayad/output/github-snake.svg">
+</picture>
 
 ---
 
